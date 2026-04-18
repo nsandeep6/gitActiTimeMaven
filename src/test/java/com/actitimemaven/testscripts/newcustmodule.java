@@ -14,6 +14,7 @@ import org.testng.Reporter;
 import org.testng.annotations.Test;
 
 import com.actitimemaven.generic.MFileLib;
+import com.actitimemaven.generic.MGenrandomnumber;
 import com.actitimemaven.pom.HomePageM;
 import com.actitimemaven.pom.TasklistM;
 import com.actitimemaven.generic.MBaseclass;
@@ -28,7 +29,10 @@ public class newcustmodule extends MBaseclass{
 		
 	MFileLib f=new MFileLib();
 	
+	
     String custName = f.readexceldata("Sheet1", 1, 4);
+    int num = MGenrandomnumber.getRandomNum();
+    String finalCustName = custName + num;
     String custDesc = f.readexceldata("Sheet1", 1, 5);
     
     // CREATING AN OBJECT OF HOME PAGE AND CALLING THE REQUIRED NON-STATIC METHODS PRESENT IN HOME PAGE//
@@ -56,7 +60,7 @@ public class newcustmodule extends MBaseclass{
 //	t.getEntercustnametbx().sendKeys("HDFC_0001");
 //	Thread.sleep(1000);
 	
-	t.getEntercustnametbx().sendKeys(custName);
+	t.getEntercustnametbx().sendKeys(finalCustName);
 	Thread.sleep(1000);
 	
 // CALLING THE GETCUSTDESCTBXTBX AND ENTERING THE CUSTOMER DESCRIPTION //

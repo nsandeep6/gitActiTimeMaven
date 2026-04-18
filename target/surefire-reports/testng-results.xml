@@ -17,40 +17,40 @@
       <![CDATA[closeBrowser]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-04-17T18:22:17 IST" name="Suite" finished-at="2026-04-17T18:22:46 IST" duration-ms="29341">
+  <suite started-at="2026-04-18T13:49:37 IST" name="Suite" finished-at="2026-04-18T13:50:11 IST" duration-ms="33547">
     <groups>
     </groups>
-    <test started-at="2026-04-17T18:22:17 IST" name="Test" finished-at="2026-04-17T18:22:46 IST" duration-ms="29341">
+    <test started-at="2026-04-18T13:49:37 IST" name="Test" finished-at="2026-04-18T13:50:11 IST" duration-ms="33547">
       <class name="com.actitimemaven.testscripts.newcustmodule">
-        <test-method is-config="true" signature="OpenBrowser()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-17T18:22:17 IST" name="OpenBrowser" finished-at="2026-04-17T18:22:20 IST" duration-ms="3368" status="PASS">
+        <test-method is-config="true" signature="OpenBrowser()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-18T13:49:37 IST" name="OpenBrowser" finished-at="2026-04-18T13:49:41 IST" duration-ms="3819" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[OpenBrowser]]>
             </line>
           </reporter-output>
         </test-method> <!-- OpenBrowser -->
-        <test-method is-config="true" signature="login()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-17T18:22:20 IST" name="login" finished-at="2026-04-17T18:22:25 IST" duration-ms="4848" status="PASS">
+        <test-method is-config="true" signature="login()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-18T13:49:41 IST" name="login" finished-at="2026-04-18T13:49:48 IST" duration-ms="6789" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[login]]>
             </line>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="createcustomer()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-17T18:22:25 IST" name="createcustomer" finished-at="2026-04-17T18:22:45 IST" duration-ms="19727" status="PASS">
+        <test-method signature="createcustomer()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-18T13:49:48 IST" name="createcustomer" finished-at="2026-04-18T13:50:09 IST" duration-ms="21034" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Creating new customer]]>
             </line>
           </reporter-output>
         </test-method> <!-- createcustomer -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-17T18:22:45 IST" name="logout" finished-at="2026-04-17T18:22:45 IST" duration-ms="388" status="PASS">
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-18T13:50:10 IST" name="logout" finished-at="2026-04-18T13:50:10 IST" duration-ms="684" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Logout]]>
             </line>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-17T18:22:45 IST" name="closeBrowser" finished-at="2026-04-17T18:22:46 IST" duration-ms="610" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.actitimemaven.testscripts.newcustmodule@4fb61f4a]" started-at="2026-04-18T13:50:10 IST" name="closeBrowser" finished-at="2026-04-18T13:50:11 IST" duration-ms="672" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[closeBrowser]]>
